@@ -11,7 +11,7 @@ demo: http://www.tsadeoapp.info/modulehelper/
 
 Client-server application - Firefox, Chrome 
 
-![snapshot](http://www.tsadeo.fr/images/p015_1_00.jpg)
+![snapshot](http://www.tsadeo.fr/snapshot/GwtModulelHelper.JPG)
 
 
 Site professionnel: http://www.tsadeo.fr/realismodulehelper.html
